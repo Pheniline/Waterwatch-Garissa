@@ -1,0 +1,118 @@
+/* Container */
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #0d6efd;
+  text-align: center;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Card */
+.card {
+  background: #f9f9f9;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border-left: 6px solid #0d6efd;
+}
+
+/* Status badges */
+.status {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  color: white;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.status.low {
+  background: #dc3545;
+}
+
+.status.medium {
+  background: #ffc107;
+  color: black;
+}
+
+.status.high {
+  background: #198754;
+}
+
+/* Form */
+.form {
+  background: white;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+}
+
+.form h2 {
+  margin-bottom: 1rem;
+}
+
+.form input,
+.form select {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.form button {
+  background: #0d6efd;
+  color: white;
+  padding: 0.7rem;
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #0b5ed7;
+}
+
+/* Actions inside cards */
+.actions {
+  margin-top: 0.8rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.actions select {
+  padding: 0.4rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.actions .delete {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.actions .delete:hover {
+  background: #b02a37;
+}
+
+/* Body background */
+body {
+  margin: 0;
+  background: #eef4fa;
+}
